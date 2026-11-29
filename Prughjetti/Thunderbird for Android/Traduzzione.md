@@ -7,7 +7,7 @@
 - Patriccollu di Santa Maria è Sichè
 
 ## Pagina ufficiale di u situ web nant’à a traduzzione
-- https://hosted.weblate.org/projects/tb-android/
+- https://hosted.weblate.org/projects/thunderbird/thunderbird-android/
 
 ## Ciò ch’ella ci vole per traduce
 - Richiestu
@@ -25,9 +25,9 @@
 
 ### Situ officiale di traduzzione
 
-Tutti i schedarii di lingua - per ogni lingua dispunibule in _Thunderbird for Android_ - si trovanu nant’à [_Weblate_](https://hosted.weblate.org/projects/tb-android/).
+Tutti i schedarii di lingua - per ogni lingua dispunibule in _Thunderbird for Android_ - si trovanu nant’à [_Weblate_](https://hosted.weblate.org/projects/thunderbird/thunderbird-android/).
 
-Quelli per a lingua corsa si trovanu quì : https://hosted.weblate.org/projects/tb-android/-/co/#components
+Quelli per a lingua corsa si trovanu quì : https://hosted.weblate.org/projects/thunderbird/thunderbird-android/-/co/#components
 
 À st'ora, ci hè 28 schedarii, di furmatu `.xml`, chì cuntenenu a traduzzione di _Thunderbird for Android_ per a piattaforma Android.
 
@@ -55,7 +55,7 @@ Quandu st’operazione si face, ghjè pussibule di riceve un messaghju elettroni
 ### In linea
 - Si pò impiegà stu metoda quandu ci hè __pocu affare à traduce__.
 - A traduzzione si face direttamente in linea nant’à u situ _Weblate_ :  
-  https://hosted.weblate.org/projects/tb-android/-/co/#components
+  https://hosted.weblate.org/projects/thunderbird/thunderbird-android/-/co/#components
 
 ### In lucale
 - Stu metoda hè piuttostu ricumandatu quandu ci hè __assai catene à traduce__.
