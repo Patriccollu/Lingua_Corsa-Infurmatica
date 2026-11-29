@@ -26,4 +26,4 @@ Tutti sti siti sò di lingua inglese.
 - [A versione di sviluppu di l’appiecazione _Thunderbird for Android_ nant’à _Google Play_](https://play.google.com/store/apps/details?id=net.thunderbird.android.beta)
 - [U blogu di e nutizie di Thunderbird nant’à l’appiecazioni **mubile**](https://blog.thunderbird.net/category/mobile-news/)
 - [U foru di **K-9 Mail** in lingua inglese](https://forum.k9mail.app/)
-- [U situ web di e traduzzioni in lingua corsa di _Thunderbird for Android_](https://hosted.weblate.org/projects/tb-android/-/co/#components)
+- [U situ web di e traduzzioni in lingua corsa di _Thunderbird for Android_](https://hosted.weblate.org/projects/thunderbird/thunderbird-android/-/co/#components)
