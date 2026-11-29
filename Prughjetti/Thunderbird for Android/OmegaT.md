@@ -7,14 +7,14 @@ Eccu l’istruzzioni per scaricà l’ultima versione di i schedarii di traduzzi
 ## Scaricamentu di i schedarii à traduce
 
 - Si pò scaricà i schedarii __in lingua inglese__ da quì :  
-  https://hosted.weblate.org/projects/tb-android/-/en/#components
+  https://hosted.weblate.org/projects/thunderbird/thunderbird-android/-/en/#components
 
 - Per ogni schedariu, ci vole à scaricallu cù un furmatu trà quelli dui :
   - u so furmatu d’origine `.xml` o `.strings` cù l’azzione `Fichiers` > `Télécharger la traduction`
   - u furmatu `.xliff` cù l’azzione `Fichiers` > `Personnaliser le téléchargement` è sceglie u furmatu preferitu, per indettu `XLIFF 1.1`
 
 - S’ella hè bisognu, si pò scaricà i schedarii in __lingua corsa__ da quì :  
-  https://hosted.weblate.org/projects/tb-android/-/co/#components
+  https://hosted.weblate.org/projects/thunderbird/thunderbird-android/-/co/#components
 
 - Tutti i schedarii scaricati anu un nome chì principià cù `tb-android-`
 
