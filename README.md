@@ -80,7 +80,7 @@ https://geneweb.tuxfamily.org/wiki/GeneWeb/fr
 _Ghjestione di genealugia di tipu « fonte aperta » è scritta in OCaml. Ghjunghje cù un’interfaccia web è pò esse impiegata in lucale o cum’è un serviziu web. Stu prugramma funziuneghja nant’à Windows, Mac è Linux._
 > 📗 __$\textcolor{orange}{\large{\text{Nota}}}$__ : A lingua corsa hè distribuita cù a versione 7.0.0 è quelle più recente.  
 > 💡 __$\textcolor{orange}{\large{\text{Astuzia}}}$__ : Si pò ancu fighjà in linea è in lingua corsa una versione di _dimustrazione_ à st’indirizzu :  
-https://demo.geneweb.tuxfamily.org/gw7/gwd?b=grimaldi&lang=co;
+https://demo.geneweb.tuxfamily.org/gw71/gwd?b=grimaldi&lang=co
 
 ## ✨ HandBrake	<a href="./Prughjetti/HandBrake/Traduzzione.md"><img src="./Icone/HandBrake.png" width="30" height="30" title="Leghje l’infurmazione nant’à a traduzzione in lingua corsa di stu prugramma"></img></a>
 https://handbrake.fr/  
@@ -141,7 +141,7 @@ _Prugramma per creà un assistente d’installazione (o stalladore) nant’à Wi
 
 ## ✨ OmegaT	<a href="./Prughjetti/OmegaT/Traduzzione.md"><img src="./Icone/OmegaT.png" width="30" height="30" title="Leghje l’infurmazione nant’à a traduzzione in lingua corsa di stu prugramma"></img></a>
 https://omegat.org/co/  
-_Attrezzu di traduzzione assistita da l’urdinatore (TAO in francese è CAT in inglese) - liberu è multipiattaforma (Windows, Mac è Linux), scrittu in Java - chì cuntene funzioni putente cum’è currispundenze simile, memoria di traduzzione, ricerca di parolla chjave, glossarii è cusì u travagliu di traduzzione hè più faciule. CI hè più d’una trentina di furmati di schedariu chì sò accettati via u modulu d’estensione di i filtri Okapi : Microsoft Office Word, Excel, PowerPoint (2007 o più recente), XHTML è HTML, OpenDocument (furmatu di schedariu nativu per LibreOffice è Apache OpenOffice), MediaWiki (Wikipedia), testu in chjaru, ecc…_
+_Attrezzu di traduzzione assistita da l’urdinatore (TAO in francese è CAT in inglese) - liberu è multipiattaforma (Windows, Mac è Linux), scrittu in Java - chì cuntene funzioni putente cum’è currispundenze simile, memoria di traduzzione, ricerca di parolla chjave, glossarii è cusì u travagliu di traduzzione hè più faciule. Ci hè più d’una trentina di furmati di schedariu chì sò accettati via u modulu d’estensione di i filtri Okapi : Microsoft Office Word, Excel, PowerPoint (2007 o più recente), XHTML è HTML, OpenDocument (furmatu di schedariu nativu per LibreOffice è Apache OpenOffice), MediaWiki (Wikipedia), testu in chjaru, ecc…_
 > ❤️ __$\textcolor{orange}{\large{\text{Nota}}}$__ : Ancu u [situ web hè traduttu in lingua corsa](https://omegat.org/co/).
 
 ## ✨ OpenTracks <a href="#"><img src="./Icone/OpenTracks.png" width="30" height="30"></img></a>
@@ -255,6 +255,11 @@ ffmpeg.
 > 💡 __$\textcolor{orange}{\large{\text{Astuzia}}}$__ : Ùn ci hè alcuna ozzione in Video DownloadHelper per sceglie a lingua di a so interfaccia perchè l’estensione impiega quella di u navigatore. À st’ora, i trè navigatori - Chrome, Firefox è Microsoft Edge - ùn cunnoscenu micca a lingua corsa. Ma, ancu di grazia, ci hè una soluzione, quantunque, per impiegà Video DownloadHelper in corsu. Per sapene di più, seguitate l’[istruzzioni per installà un schedariu di lingua](./Prughjetti/Video%20DownloadHelper/Installazione.md).  
 > ⚠️ __$\textcolor{red}{\large{\text{Fate casu}}}$__ : per disgrazia, l’interfaccia grafica nova chì hè distribuita cù a versione v9 ùn ricunnosce più a lingua corsa. Dunque, per impiegà _Video DownloadHelper_ in lingua corsa, ci vole à sceglie sia l’interfaccia anziana cù a versione v9, sia stà cù a versione v8.
 
+## ✨ Virtaal <a href="#"><img src="./Icone/Virtaal.png" width="30" height="30"></img></a>
+https://virtaal.translatehouse.org/  
+_Attrezzu graficu di traduzzione, liberu è multipiattaforma (Windows, Mac è Linux), per aiutà un traduttore umanu à traduce schedarii in altre lingue. U so scopu hè d’offre una cumbinazione deliziosa di simplicità è di putenza. S’integra cù risorse in linea selezziunate per rende a traduzzione piacevule, aiutendu dinù à amendanne a qualità. U so puntu fucale iniziale hè a traduzzione di prugrammi (lucalizazione o l10n), ma à dilla franca, hè cuncipitu per esse ghjuvevule cum’è un attrezzu generale per a traduzzione assistata da l’urdinatore (TAO in francese è CAT in inglese). E so funzioni principale sò : riadopru di traduzzione (memoria di traduzzione), assistenza per a terminolugia, cumpienda è currettore autumatichi, persunalizazione di i cuntrolli di qualità per parechje lingue, accessu faciule à i schedarii è a documentazione recenti, l’elementi ricunnisciuti ùn richiedenu micca d’esse stampittati, cuntrolli di qualità durante a stampittata, è ancu di più. I furmati di schedariu chì sò accettati sò : Gettext (.po è .mo), XLIFF (.xlf), TMX, TBX, WordFast TM (.txt), Qt Linguist (.ts), Qt Phrase Book (.qph), glossariu OmegaT (.tab è .utf8). U so nome - Virtaal - hè un ghjocu di parolla in Afrikaans chì vole dì « per a lingua » ma chì si referisce dinù à a traduzzione._
+> 📗 __$\textcolor{orange}{\large{\text{Nota}}}$__ : A lingua corsa hè distribuita cù a versione 1.0.0 è quelle più recente.
+
 ## ✨ VirtualMIDISynth <a href="./Prughjetti/VirtualMIDISynth/Traduzzione.md"><img src="./Icone/VirtualMIDISynth.png" width="30" height="30" title="Leghje l’infurmazione nant’à a traduzzione in lingua corsa di stu prugramma"></img></a>
 https://coolsoft.altervista.org/en/virtualmidisynth  
 _Sintetizatore MIDI chì funziuneghja cum’è un pilotu multimedià Windows è chì pò esse impiegatu cum’è un apparechju classicu d’esciuta MIDI. Appughjatu nant’à a bibliuteca BASS sviluppata da un4seen, VirtualMIDISynth pò funziunà nant’à Windows XP (SP3) / Vista (SP1) / 7 (SP1) / 8.x / 10 (x86 o x64)._
@@ -298,10 +303,6 @@ _impieghendu i protocolli di parolle d’intesa à usu unicu. I gettoni ponu ess
 http://mozbackup.jasnapaka.com/  
 _Attrezzu per creà una copia di securità (salvaguardia) d’un prufilu Firefox, Thunderbird, o d’altri prugrammi sviluppati da a fundazione Mozilla. È dopu, s’ella hè bisognu, d’impiegà sta copia per rimette in piazza (risturà) u prufilu, per indettu s’ellu hè statu alteratu o dannighjatu._
 > 💡 __$\textcolor{orange}{\large{\text{Astuzia}}}$__ : Cum’è MozBackup ùn cunnosce chì una lingua unica à u listessu tempu, eccu l’[istruzzioni particulare per impiegà MozBackup in lingua corsa](./Prughjetti/MozBackup/Installazione.md).
-
-## ⏳ Virtaal <a href="#"><img src="./Icone/Virtaal.png" width="30" height="30"></img></a>
-https://virtaal.translatehouse.org/  
-_Attrezzu graficu di traduzzione, liberu è multipiattaforma (Windows, Mac è Linux), per aiutà un traduttore umanu à traduce schedarii in altre lingue. U so scopu hè d’offre una cumbinazione deliziosa di simplicità è di putenza. S’integra cù risorse in linea selezziunate per rende a traduzzione piacevule, aiutendu dinù à amendanne a qualità. U so puntu fucale iniziale hè a traduzzione di prugrammi (lucalizazione o l10n), ma à dilla franca, hè cuncipitu per esse ghjuvevule cum’è un attrezzu generale per a traduzzione assistata da l’urdinatore (TAO in francese è CAT in inglese). E so funzioni principale sò : riadopru di traduzzione (memoria di traduzzione), assistenza per a terminolugia, cumpienda è currettore autumatichi, persunalizazione di i cuntrolli di qualità per parechje lingue, accessu faciule à i schedarii è a documentazione recenti, l’elementi ricunnisciuti ùn richiedenu micca d’esse stampittati, cuntrolli di qualità durante a stampittata, è ancu di più. I furmati di schedariu chì sò accettati sò : Gettext (.po è .mo), XLIFF (.xlf), TMX, TBX, WordFast TM (.txt), Qt Linguist (.ts), Qt Phrase Book (.qph), glossariu OmegaT (.tab è .utf8). U so nome - Virtaal - hè un ghjocu di parolla in Afrikaans chì vole dì « per a lingua » ma chì si referisce dinù à a traduzzione._
 
 ## ⏳ WinCDEmu <a href="./Prughjetti/WinCDEmu/ReadMe.md"><img src="./Icone/WinCDEmu.png" width="30" height="30" title="Leghje l’infurmazione nant’à a traduzzione in lingua corsa di stu prugramma"></img></a>
 https://wincdemu.sysprogs.org/  
